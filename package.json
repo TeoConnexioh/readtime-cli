@@ -12,6 +12,14 @@
   "keywords": ["reading-time", "markdown", "cli", "word-count", "content"],
   "author": "Paperclip Engineering",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/TeoConnexioh/readtime-cli.git"
+  },
+  "homepage": "https://github.com/TeoConnexioh/readtime-cli#readme",
+  "bugs": {
+    "url": "https://github.com/TeoConnexioh/readtime-cli/issues"
+  },
   "engines": {
     "node": ">=14.0.0"
   }
